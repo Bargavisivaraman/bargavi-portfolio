@@ -668,13 +668,13 @@
             <h3 style="font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:600;color:var(--cream);line-height:1.1;margin-bottom:8px;">Sentinel <em style="color:#338ced;">LLM Gateway</em></h3>
             <div style="font-family:var(--mono);font-size:0.62rem;letter-spacing:0.1em;color:var(--muted);margin-bottom:20px;">Gateway and Observability for OpenAI, Anthropic and Gemini</div>
 
-            <p style="font-size:0.88rem;line-height:1.8;color:rgba(236,228,212,0.6);margin-bottom:20px;">One OpenAI-compatible endpoint in front of every major model provider. Sentinel retries and fails over between providers, opens circuit breakers on failing upstreams, caches repeated prompts in Redis, enforces per-key rate limits and monthly budgets, tracks cost per request, and translates tool calls so one agent loop runs on any model. A live dashboard shows latency, spend, cache savings and agent traffic.</p>
+            <p style="font-size:0.88rem;line-height:1.8;color:rgba(236,228,212,0.6);margin-bottom:20px;">One OpenAI-compatible endpoint in front of every major model provider. Sentinel retries and fails over between providers, opens circuit breakers on failing upstreams, caches repeated prompts in Redis, enforces per-key rate limits and monthly budgets, tracks cost per request, and translates tool calls so one agent loop runs on any model. A live dashboard follows every request from app to model to provider and replays each agent run step by step, next to latency, spend and cache savings.</p>
 
             <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-bottom:22px;">
               <div style="background:rgba(51,140,237,0.06);border:1px solid rgba(51,140,237,0.15);padding:12px 10px;"><div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cream);line-height:1;">1,791</div><div style="font-family:var(--mono);font-size:0.5rem;letter-spacing:0.08em;color:var(--muted);margin-top:6px;text-transform:uppercase;">requests / sec</div></div>
               <div style="background:rgba(51,140,237,0.06);border:1px solid rgba(51,140,237,0.15);padding:12px 10px;"><div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cream);line-height:1;">51 ms</div><div style="font-family:var(--mono);font-size:0.5rem;letter-spacing:0.08em;color:var(--muted);margin-top:6px;text-transform:uppercase;">p95 overhead</div></div>
               <div style="background:rgba(51,140,237,0.06);border:1px solid rgba(51,140,237,0.15);padding:12px 10px;"><div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cream);line-height:1;">167x</div><div style="font-family:var(--mono);font-size:0.5rem;letter-spacing:0.08em;color:var(--muted);margin-top:6px;text-transform:uppercase;">faster cache hits</div></div>
-              <div style="background:rgba(51,140,237,0.06);border:1px solid rgba(51,140,237,0.15);padding:12px 10px;"><div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cream);line-height:1;">197</div><div style="font-family:var(--mono);font-size:0.5rem;letter-spacing:0.08em;color:var(--muted);margin-top:6px;text-transform:uppercase;">automated tests</div></div>
+              <div style="background:rgba(51,140,237,0.06);border:1px solid rgba(51,140,237,0.15);padding:12px 10px;"><div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cream);line-height:1;">340</div><div style="font-family:var(--mono);font-size:0.5rem;letter-spacing:0.08em;color:var(--muted);margin-top:6px;text-transform:uppercase;">automated tests</div></div>
             </div>
             <div style="font-family:var(--mono);font-size:0.52rem;letter-spacing:0.06em;color:rgba(236,228,212,0.4);margin:-12px 0 20px;">Measured with Locust load tests on a single worker</div>
 
@@ -686,9 +686,9 @@
               <a href="https://github.com/Bargavisivaraman/sentinel" target="_blank" style="font-family:var(--mono);font-size:0.6rem;letter-spacing:0.1em;color:var(--muted);text-decoration:none;border:1px solid var(--muted2);padding:10px 24px;display:inline-block;">GitHub ↗</a>
             </div>
           </div>
-          <!-- Sentinel dashboard screenshot (click to view the full page) -->
-          <button type="button" class="media-tile" data-full="assets/images/sentinel-dashboard-full.jpg" data-cap="Sentinel dashboard, full page" style="aspect-ratio:16/10;border-color:rgba(51,140,237,0.25);">
-            <img src="assets/images/sentinel-dashboard.jpg" alt="Sentinel dashboard with benchmark numbers, metric tiles and traffic charts" loading="lazy" style="object-position:top left;">
+          <!-- Sentinel dashboard screenshot (click to view an agent run opened as a waterfall) -->
+          <button type="button" class="media-tile" data-full="assets/images/sentinel-dashboard-full.jpg?v=2" data-cap="Sentinel dashboard, an agent run step by step" style="aspect-ratio:16/10;border-color:rgba(51,140,237,0.25);">
+            <img src="assets/images/sentinel-dashboard.jpg?v=2" alt="Sentinel dashboard following requests from app to model to provider, above a card for each provider" loading="lazy" style="object-position:top left;">
           </button>
         </div>
       </div>
